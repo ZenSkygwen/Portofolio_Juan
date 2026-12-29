@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="id" data-theme="dark">
 
 <head>
@@ -281,292 +281,362 @@
     <section id="project" class="projects">
       <div class="container">
         <div class="projects-header">
-          <div>
-            <span class="section-label reveal">My Projects</span>
-            <h2 class="section-title reveal reveal-delay-1">Featured Projects</h2>
-            <p class="section-desc reveal reveal-delay-2">Some projects I've worked on.</p>
-          </div>
-          <div class="carousel-nav reveal">
-            <button class="carousel-btn" id="prevBtn" type="button" aria-label="Project sebelumnya">
-              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"
-                stroke-width="2.2">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
-              </svg>
-            </button>
-            <button class="carousel-btn" id="nextBtn" type="button" aria-label="Project berikutnya">
-              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"
-                stroke-width="2.2">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
-              </svg>
-            </button>
-          </div>
+          <span class="section-label reveal">My Projects</span>
+          <h2 class="section-title reveal reveal-delay-1">Featured Projects</h2>
+          <p class="section-desc reveal reveal-delay-2">Some projects I've worked on, organized into web development and data analytics.</p>
         </div>
 
-        <div class="carousel" id="carousel" tabindex="0" role="region" aria-label="Daftar project">
+        <div class="projects-split">
 
-          <!-- CARD 1: Roaster -->
-          <article class="project-card reveal-scale">
-            <div class="project-card-image"
-              style="background-image: url('See%20Project/Roaster/LandingPage.png'); background-size: cover; background-position: center;">
-              <span class="project-tag">AI CV Screening Score</span>
+          <!-- LEFT: WEB PROJECTS -->
+          <div class="project-column project-column--web reveal">
+            <div class="project-column-header">
+              <div class="project-column-heading">
+                <div class="project-column-icon web" aria-hidden="true">
+                  <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+                    stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round"
+                      d="M16 18l6-6-6-6M8 6l-6 6 6 6" />
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="project-column-title">Web Projects</h3>
+                  <span class="project-column-count">5 Projects</span>
+                </div>
+              </div>
+              <div class="carousel-nav">
+                <button class="carousel-btn" id="webPrevBtn" type="button" aria-label="Web project sebelumnya">
+                  <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+                    stroke-width="2.2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
+                  </svg>
+                </button>
+                <button class="carousel-btn" id="webNextBtn" type="button" aria-label="Web project berikutnya">
+                  <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+                    stroke-width="2.2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+                  </svg>
+                </button>
+              </div>
             </div>
-            <div class="project-card-body">
-              <h3 class="project-card-title">Roaster</h3>
-              <p class="project-card-desc">An AI-based web tool that scores how closely a CV matches a target job. 
-                It analyzes the resume against the job requirements, giving instant feedback on compatibility before applying.</p>
-              <p class="project-card-tech">Laravel · Gemini</p>
-              <button class="project-card-link see-more-btn" id="project-link-1" data-project-id="0"
-                aria-label="See More about Roaster">
-                See More
-                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"
-                  stroke-width="2">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
-                </svg>
-              </button>
-            </div>
-          </article>
 
-          <!-- CARD 2: B-Nexus -->
-          <article class="project-card reveal-scale">
-            <div class="project-card-image"
-              style="background-image: url('See%20Project/BNexus/LandingPage.png'); background-size: cover; background-position: center;">
-              <span class="project-tag">LMS for Binusians Powered by AI Tools</span>
-            </div>
-            <div class="project-card-body">
-              <h3 class="project-card-title">B-Nexus</h3>
-              <p class="project-card-desc">An AI-powered LMS platform that helps BINUS Computer Science 
-                students quickly locate course materials and test their comprehension through interactive practice.</p>
-              <p class="project-card-tech">Mongo DB · Express.js · React · Node.js</p>
-              <button class="project-card-link see-more-btn" id="project-link-2" data-project-id="1"
-                aria-label="See More about Roaster">
-                See More
-                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"
-                  stroke-width="2">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
-                </svg>
-              </button>
-            </div>
-          </article>
-          
-          <!-- CARD 3: SteamRec -->
-          <article class="project-card reveal-scale">
-            <div class="project-card-image"
-              style="background-image: url('See%20Project/SteamRec/Home_Page.png'); background-size: cover; background-position: center;">
-              <span class="project-tag">Web App &amp; Recommendation</span>
-            </div>
-            <div class="project-card-body">
-              <h3 class="project-card-title">SteamRec</h3>
-              <p class="project-card-desc">An interactive Steam game recommendation and catalog platform featuring
-                real-time filtering, genre sorting, game highlights, and personalized discovery.</p>
-              <p class="project-card-tech">HTML · CSS · JavaScript · Supabase</p>
-              <button class="project-card-link see-more-btn" id="project-link-3" data-project-id="2"
-                aria-label="See More about SteamRec">
-                See More
-                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"
-                  stroke-width="2">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
-                </svg>
-              </button>
-            </div>
-          </article>
+            <div class="carousel project-column-carousel" id="webCarousel" tabindex="0" role="region"
+              aria-label="Daftar Web Projects">
 
-          <!-- CARD 4: Caronomics -->
-          <article class="project-card reveal-scale">
-            <div class="project-card-image"
-              style="background-image: url('See%20Project/Caronomics/Landing_Page.png'); background-size: cover; background-position: center;">
-              <span class="project-tag">Automotive Web Platform</span>
-            </div>
-            <div class="project-card-body">
-              <h3 class="project-card-title">Caronomics</h3>
-              <p class="project-card-desc">A modern automobile exploration catalog offering comprehensive brand-grouped
-                vehicle showcases, pricing insights, specs, and dynamic multi-parameter filtering.</p>
-              <p class="project-card-tech">HTML · CSS · JavaScript · Supabase</p>
-              <button class="project-card-link see-more-btn" id="project-link-4" data-project-id="3"
-                aria-label="See More about Caronomics">
-                See More
-                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"
-                  stroke-width="2">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
-                </svg>
-              </button>
-            </div>
-          </article>
+              <!-- CARD 1: Roaster -->
+              <article class="project-card">
+                <div class="project-card-image"
+                  style="background-image: url('See%20Project/Roaster/LandingPage.png'); background-size: cover; background-position: center;">
+                  <span class="project-tag">AI CV Screening Score</span>
+                </div>
+                <div class="project-card-body">
+                  <h3 class="project-card-title">Roaster</h3>
+                  <p class="project-card-desc">An AI-based web tool that scores how closely a CV matches a target job. 
+                    It analyzes the resume against the job requirements, giving instant feedback on compatibility before applying.</p>
+                  <p class="project-card-tech">Laravel · Gemini</p>
+                  <button class="project-card-link see-more-btn" id="project-link-1" data-project-id="0"
+                    aria-label="See More about Roaster">
+                    See More
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+                      stroke-width="2">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                    </svg>
+                  </button>
+                </div>
+              </article>
 
-          <!-- CARD 5: ShipDeckk -->
-          <article class="project-card reveal-scale">
-            <div class="project-card-image"
-              style="background-image: url('See%20Project/ShipDeckk/Home_Page.png'); background-size: cover; background-position: center;">
-              <span class="project-tag">Maritime Web Platform</span>
-            </div>
-            <div class="project-card-body">
-              <h3 class="project-card-title">ShipDeckk</h3>
-              <p class="project-card-desc">A premier maritime architecture platform showcasing luxury superyachts,
-                commercial cargo fleets, technical vessel specifications, and maritime brokerage services.</p>
-              <p class="project-card-tech">HTML · CSS · JavaScript · UI/UX</p>
-              <button class="project-card-link see-more-btn" id="project-link-5" data-project-id="4"
-                aria-label="See More about ShipDeckk">
-                See More
-                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"
-                  stroke-width="2">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
-                </svg>
-              </button>
-            </div>
-          </article>
+              <!-- CARD 2: B-Nexus -->
+              <article class="project-card">
+                <div class="project-card-image"
+                  style="background-image: url('See%20Project/BNexus/LandingPage.png'); background-size: cover; background-position: center;">
+                  <span class="project-tag">LMS for Binusians Powered by AI Tools</span>
+                </div>
+                <div class="project-card-body">
+                  <h3 class="project-card-title">B-Nexus</h3>
+                  <p class="project-card-desc">An AI-powered LMS platform that helps BINUS Computer Science 
+                    students quickly locate course materials and test their comprehension through interactive practice.</p>
+                  <p class="project-card-tech">Mongo DB · Express.js · React · Node.js</p>
+                  <button class="project-card-link see-more-btn" id="project-link-2" data-project-id="1"
+                    aria-label="See More about B-Nexus">
+                    See More
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+                      stroke-width="2">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                    </svg>
+                  </button>
+                </div>
+              </article>
 
-          <!-- CARD 6: Simple ETL + Visualization -->
-          <article class="project-card reveal-scale">
-            <div class="project-card-image"
-              style="background-image: url('See%20Project/Simple%20ETL%20%2B%20Visualization/%233%20Power_BI%20Overview.png'); background-size: cover; background-position: center;">
-              <span class="project-tag">Data Engineering &amp; Visualization</span>
-            </div>
-            <div class="project-card-body">
-              <h3 class="project-card-title">Online Shop Sales Analysis</h3>
-              <p class="project-card-desc">An end-to-end ETL pipeline extracting raw CSV data, transforming it via
-                PostgreSQL queries, and visualizing insights through an interactive Power BI dashboard.</p>
-              <p class="project-card-tech">CSV · PostgreSQL · Power BI</p>
-              <button class="project-card-link see-more-btn" id="project-link-6" data-project-id="5"
-                aria-label="See More about Simple ETL + Visualization">
-                See More
-                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"
-                  stroke-width="2">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
-                </svg>
-              </button>
-            </div>
-          </article>
+              <!-- CARD 3: SteamRec -->
+              <article class="project-card">
+                <div class="project-card-image"
+                  style="background-image: url('See%20Project/SteamRec/Home_Page.png'); background-size: cover; background-position: center;">
+                  <span class="project-tag">Web App &amp; Recommendation</span>
+                </div>
+                <div class="project-card-body">
+                  <h3 class="project-card-title">SteamRec</h3>
+                  <p class="project-card-desc">An interactive Steam game recommendation and catalog platform featuring
+                    real-time filtering, genre sorting, game highlights, and personalized discovery.</p>
+                  <p class="project-card-tech">HTML · CSS · JavaScript · Supabase</p>
+                  <button class="project-card-link see-more-btn" id="project-link-3" data-project-id="2"
+                    aria-label="See More about SteamRec">
+                    See More
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+                      stroke-width="2">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                    </svg>
+                  </button>
+                </div>
+              </article>
 
-          <!-- CARD 7: Excel Dashboard Analyst -->
-          <article class="project-card reveal-scale">
-            <div class="project-card-image"
-              style="background-image: url('See%20Project/Excel%20Dashboard%20Analyst/%233%20creating%20visualization%20and%20insight.png'); background-size: cover; background-position: center;">
-              <span class="project-tag">Data Analytics</span>
-            </div>
-            <div class="project-card-body">
-              <h3 class="project-card-title">Decathlon Excel Dashboard</h3>
-              <p class="project-card-desc">Data analysis and interactive dashboard creation using Microsoft Excel —
-                covering data overview, pivot table construction, and rich visualization with insights.</p>
-              <p class="project-card-tech">Microsoft Excel · Pivot Table · Dashboard</p>
-              <button class="project-card-link see-more-btn" id="project-link-7" data-project-id="6"
-                aria-label="See More about Excel Dashboard Analyst">
-                See More
-                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"
-                  stroke-width="2">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
-                </svg>
-              </button>
-            </div>
-          </article>
+              <!-- CARD 4: Caronomics -->
+              <article class="project-card">
+                <div class="project-card-image"
+                  style="background-image: url('See%20Project/Caronomics/Landing_Page.png'); background-size: cover; background-position: center;">
+                  <span class="project-tag">Automotive Web Platform</span>
+                </div>
+                <div class="project-card-body">
+                  <h3 class="project-card-title">Caronomics</h3>
+                  <p class="project-card-desc">A modern automobile exploration catalog offering comprehensive brand-grouped
+                    vehicle showcases, pricing insights, specs, and dynamic multi-parameter filtering.</p>
+                  <p class="project-card-tech">HTML · CSS · JavaScript · Supabase</p>
+                  <button class="project-card-link see-more-btn" id="project-link-4" data-project-id="3"
+                    aria-label="See More about Caronomics">
+                    See More
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+                      stroke-width="2">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                    </svg>
+                  </button>
+                </div>
+              </article>
 
-          <!-- CARD 8: End to End Data Analysis -->
-          <article class="project-card reveal-scale">
-            <div class="project-card-image"
-              style="background-image: url('See%20Project/End%20to%20End%20Data%20Analysis/%235%20Overview%20Marketing%20Analysis%20Dashboard.png'); background-size: cover; background-position: center;">
-              <span class="project-tag">End-to-End Analytics</span>
-            </div>
-            <div class="project-card-body">
-              <h3 class="project-card-title">Marketing and Product Analysis </h3>
-              <p class="project-card-desc">Full pipeline: SQL Server data loading &amp; querying → Python NLP (NLTK)
-                sentiment analysis → joined model → Power BI marketing &amp; product dashboards.</p>
-              <p class="project-card-tech">SQL Server · Python · NLTK · Power BI</p>
-              <button class="project-card-link see-more-btn" id="project-link-8" data-project-id="7"
-                aria-label="See More about End to End Data Analysis">
-                See More
-                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"
-                  stroke-width="2">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
-                </svg>
-              </button>
-            </div>
-          </article>
+              <!-- CARD 5: ShipDeckk -->
+              <article class="project-card">
+                <div class="project-card-image"
+                  style="background-image: url('See%20Project/ShipDeckk/Home_Page.png'); background-size: cover; background-position: center;">
+                  <span class="project-tag">Maritime Web Platform</span>
+                </div>
+                <div class="project-card-body">
+                  <h3 class="project-card-title">ShipDeckk</h3>
+                  <p class="project-card-desc">A premier maritime architecture platform showcasing luxury superyachts,
+                    commercial cargo fleets, technical vessel specifications, and maritime brokerage services.</p>
+                  <p class="project-card-tech">HTML · CSS · JavaScript · UI/UX</p>
+                  <button class="project-card-link see-more-btn" id="project-link-5" data-project-id="4"
+                    aria-label="See More about ShipDeckk">
+                    See More
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+                      stroke-width="2">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                    </svg>
+                  </button>
+                </div>
+              </article>
 
-          <!-- CARD 9: Data Cleaning and EDA using Python -->
-          <article class="project-card reveal-scale">
-            <div class="project-card-image"
-              style="background-image: url('See%20Project/Data%20Cleaning%20and%20EDA%20using%20Python/%233%20plotting%20to%20see%20distributions%20and%20outliers.png'); background-size: cover; background-position: center;">
-              <span class="project-tag">Data Cleaning &amp; EDA</span>
             </div>
-            <div class="project-card-body">
-              <h3 class="project-card-title">Data Cleaning &amp; EDA (Python)</h3>
-              <p class="project-card-desc">Cleaning raw XLSX data, performing exploratory analysis with distribution
-                plots, detecting and handling outliers using the IQR method, and drawing meaningful conclusions.</p>
-              <p class="project-card-tech">Python · Pandas · Matplotlib · Seaborn</p>
-              <button class="project-card-link see-more-btn" id="project-link-9" data-project-id="8"
-                aria-label="See More about Data Cleaning and EDA using Python">
-                See More
-                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"
-                  stroke-width="2">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
-                </svg>
-              </button>
-            </div>
-          </article>
 
-          <!-- CARD 10: Pentaho + Visualization -->
-          <article class="project-card reveal-scale">
-            <div class="project-card-image"
-              style="background-image: url('See%20Project/Pentaho%20%2B%20Visualization/%234%20Power%20BI%20viz%201.png'); background-size: cover; background-position: center;">
-              <span class="project-tag">ETL &amp; BI</span>
+            <div class="project-column-footer">
+              <div class="carousel-dots" id="webDots" aria-label="Navigasi Web Projects"></div>
+              <span class="carousel-counter" id="webCounter">1 / 5</span>
             </div>
-            <div class="project-card-body">
-              <h3 class="project-card-title">Pizza Sales Report</h3>
-              <p class="project-card-desc">ETL workflow using Pentaho Data Integration: extracting from XLSX, data
-                cleaning &amp; preprocessing, loading into MySQL, then building rich Power BI dashboards.</p>
-              <p class="project-card-tech">Pentaho · MySQL · Power BI</p>
-              <button class="project-card-link see-more-btn" id="project-link-10" data-project-id="9"
-                aria-label="See More about Pentaho + Visualization">
-                See More
-                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"
-                  stroke-width="2">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
-                </svg>
-              </button>
-            </div>
-          </article>
+          </div>
 
-          <!-- CARD 11: Python Prediction Dashboard -->
-          <article class="project-card reveal-scale">
-            <div class="project-card-image"
-              style="background-image: url('See%20Project/Python%20Prediction%20Dashboard/%233%20Oveview%20dashboard.png'); background-size: cover; background-position: center;">
-              <span class="project-tag">ML &amp; Dashboard</span>
+          <!-- RIGHT: DATA PROJECTS -->
+          <div class="project-column project-column--data reveal reveal-delay-2">
+            <div class="project-column-header">
+              <div class="project-column-heading">
+                <div class="project-column-icon data" aria-hidden="true">
+                  <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+                    stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round"
+                      d="M4 19h16M7 16v-5M12 16V7M17 16v-3" />
+                  </svg>
+                </div>
+                <div>
+                  <h3 class="project-column-title">Data Projects</h3>
+                  <span class="project-column-count">7 Projects</span>
+                </div>
+              </div>
+              <div class="carousel-nav">
+                <button class="carousel-btn" id="dataPrevBtn" type="button" aria-label="Data project sebelumnya">
+                  <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+                    stroke-width="2.2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
+                  </svg>
+                </button>
+                <button class="carousel-btn" id="dataNextBtn" type="button" aria-label="Data project berikutnya">
+                  <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+                    stroke-width="2.2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+                  </svg>
+                </button>
+              </div>
             </div>
-            <div class="project-card-body">
-              <h3 class="project-card-title">Subscribers Prediction Dashboard</h3>
-              <p class="project-card-desc">Machine learning prediction model built with Python and deployed as an
-                interactive Streamlit dashboard, enabling real-time data input and outcome forecasting.</p>
-              <p class="project-card-tech">Python · Scikit-learn · Streamlit</p>
-              <button class="project-card-link see-more-btn" id="project-link-11" data-project-id="10"
-                aria-label="See More about Python Prediction Dashboard">
-                See More
-                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"
-                  stroke-width="2">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
-                </svg>
-              </button>
-            </div>
-          </article>
 
-          <!-- CARD 12: Revenue & Profit Analysis Dashboard -->
-          <article class="project-card reveal-scale">
-            <div class="project-card-image"
-              style="background-image: url('See%20Project/Revenue%20%26%20Profit%20Analysis%20Dashboard/%232%20Dashboard%20Final.png'); background-size: cover; background-position: center;">
-              <span class="project-tag">Data Visualization</span>
+            <div class="carousel project-column-carousel" id="dataCarousel" tabindex="0" role="region"
+              aria-label="Daftar Data Projects">
+
+              <!-- CARD 6: Simple ETL + Visualization -->
+              <article class="project-card">
+                <div class="project-card-image"
+                  style="background-image: url('See%20Project/Simple%20ETL%20%2B%20Visualization/%233%20Power_BI%20Overview.png'); background-size: cover; background-position: center;">
+                  <span class="project-tag">Data Engineering &amp; Visualization</span>
+                </div>
+                <div class="project-card-body">
+                  <h3 class="project-card-title">Online Shop Sales Analysis</h3>
+                  <p class="project-card-desc">An end-to-end ETL pipeline extracting raw CSV data, transforming it via
+                    PostgreSQL queries, and visualizing insights through an interactive Power BI dashboard.</p>
+                  <p class="project-card-tech">CSV · PostgreSQL · Power BI</p>
+                  <button class="project-card-link see-more-btn" id="project-link-6" data-project-id="5"
+                    aria-label="See More about Simple ETL + Visualization">
+                    See More
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+                      stroke-width="2">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                    </svg>
+                  </button>
+                </div>
+              </article>
+
+              <!-- CARD 7: Excel Dashboard Analyst -->
+              <article class="project-card">
+                <div class="project-card-image"
+                  style="background-image: url('See%20Project/Excel%20Dashboard%20Analyst/%233%20creating%20visualization%20and%20insight.png'); background-size: cover; background-position: center;">
+                  <span class="project-tag">Data Analytics</span>
+                </div>
+                <div class="project-card-body">
+                  <h3 class="project-card-title">Decathlon Excel Dashboard</h3>
+                  <p class="project-card-desc">Data analysis and interactive dashboard creation using Microsoft Excel —
+                    covering data overview, pivot table construction, and rich visualization with insights.</p>
+                  <p class="project-card-tech">Microsoft Excel · Pivot Table · Dashboard</p>
+                  <button class="project-card-link see-more-btn" id="project-link-7" data-project-id="6"
+                    aria-label="See More about Excel Dashboard Analyst">
+                    See More
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+                      stroke-width="2">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                    </svg>
+                  </button>
+                </div>
+              </article>
+
+              <!-- CARD 8: End to End Data Analysis -->
+              <article class="project-card">
+                <div class="project-card-image"
+                  style="background-image: url('See%20Project/End%20to%20End%20Data%20Analysis/%235%20Overview%20Marketing%20Analysis%20Dashboard.png'); background-size: cover; background-position: center;">
+                  <span class="project-tag">End-to-End Analytics</span>
+                </div>
+                <div class="project-card-body">
+                  <h3 class="project-card-title">Marketing and Product Analysis </h3>
+                  <p class="project-card-desc">Full pipeline: SQL Server data loading &amp; querying → Python NLP (NLTK)
+                    sentiment analysis → joined model → Power BI marketing &amp; product dashboards.</p>
+                  <p class="project-card-tech">SQL Server · Python · NLTK · Power BI</p>
+                  <button class="project-card-link see-more-btn" id="project-link-8" data-project-id="7"
+                    aria-label="See More about End to End Data Analysis">
+                    See More
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+                      stroke-width="2">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                    </svg>
+                  </button>
+                </div>
+              </article>
+
+              <!-- CARD 9: Data Cleaning and EDA using Python -->
+              <article class="project-card">
+                <div class="project-card-image"
+                  style="background-image: url('See%20Project/Data%20Cleaning%20and%20EDA%20using%20Python/%233%20plotting%20to%20see%20distributions%20and%20outliers.png'); background-size: cover; background-position: center;">
+                  <span class="project-tag">Data Cleaning &amp; EDA</span>
+                </div>
+                <div class="project-card-body">
+                  <h3 class="project-card-title">Data Cleaning &amp; EDA (Python)</h3>
+                  <p class="project-card-desc">Cleaning raw XLSX data, performing exploratory analysis with distribution
+                    plots, detecting and handling outliers using the IQR method, and drawing meaningful conclusions.</p>
+                  <p class="project-card-tech">Python · Pandas · Matplotlib · Seaborn</p>
+                  <button class="project-card-link see-more-btn" id="project-link-9" data-project-id="8"
+                    aria-label="See More about Data Cleaning and EDA using Python">
+                    See More
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+                      stroke-width="2">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                    </svg>
+                  </button>
+                </div>
+              </article>
+
+              <!-- CARD 10: Pentaho + Visualization -->
+              <article class="project-card">
+                <div class="project-card-image"
+                  style="background-image: url('See%20Project/Pentaho%20%2B%20Visualization/%234%20Power%20BI%20viz%201.png'); background-size: cover; background-position: center;">
+                  <span class="project-tag">ETL &amp; BI</span>
+                </div>
+                <div class="project-card-body">
+                  <h3 class="project-card-title">Pizza Sales Report</h3>
+                  <p class="project-card-desc">ETL workflow using Pentaho Data Integration: extracting from XLSX, data
+                    cleaning &amp; preprocessing, loading into MySQL, then building rich Power BI dashboards.</p>
+                  <p class="project-card-tech">Pentaho · MySQL · Power BI</p>
+                  <button class="project-card-link see-more-btn" id="project-link-10" data-project-id="9"
+                    aria-label="See More about Pentaho + Visualization">
+                    See More
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+                      stroke-width="2">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                    </svg>
+                  </button>
+                </div>
+              </article>
+
+              <!-- CARD 11: Python Prediction Dashboard -->
+              <article class="project-card">
+                <div class="project-card-image"
+                  style="background-image: url('See%20Project/Python%20Prediction%20Dashboard/%233%20Oveview%20dashboard.png'); background-size: cover; background-position: center;">
+                  <span class="project-tag">ML &amp; Dashboard</span>
+                </div>
+                <div class="project-card-body">
+                  <h3 class="project-card-title">Subscribers Prediction Dashboard</h3>
+                  <p class="project-card-desc">Machine learning prediction model built with Python and deployed as an
+                    interactive Streamlit dashboard, enabling real-time data input and outcome forecasting.</p>
+                  <p class="project-card-tech">Python · Scikit-learn · Streamlit</p>
+                  <button class="project-card-link see-more-btn" id="project-link-11" data-project-id="10"
+                    aria-label="See More about Python Prediction Dashboard">
+                    See More
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+                      stroke-width="2">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                    </svg>
+                  </button>
+                </div>
+              </article>
+
+              <!-- CARD 12: Revenue & Profit Analysis Dashboard -->
+              <article class="project-card">
+                <div class="project-card-image"
+                  style="background-image: url('See%20Project/Revenue%20%26%20Profit%20Analysis%20Dashboard/%232%20Dashboard%20Final.png'); background-size: cover; background-position: center;">
+                  <span class="project-tag">Data Visualization</span>
+                </div>
+                <div class="project-card-body">
+                  <h3 class="project-card-title">Bike Sales Analysis Dashboard</h3>
+                  <p class="project-card-desc">Group project analyzing a company's revenue &amp; profit data from CSV,
+                    building a comprehensive Tableau dashboard with multi-page interactive financial visualizations.</p>
+                  <p class="project-card-tech">CSV · Tableau</p>
+                  <button class="project-card-link see-more-btn" id="project-link-12" data-project-id="11"
+                    aria-label="See More about Revenue and Profit Analysis Dashboard">
+                    See More
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+                      stroke-width="2">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                    </svg>
+                  </button>
+                </div>
+              </article>
+
             </div>
-            <div class="project-card-body">
-              <h3 class="project-card-title">Bike Sales Analysis Dashboard</h3>
-              <p class="project-card-desc">Group project analyzing a company's revenue &amp; profit data from CSV,
-                building a comprehensive Tableau dashboard with multi-page interactive financial visualizations.</p>
-              <p class="project-card-tech">CSV · Tableau</p>
-              <button class="project-card-link see-more-btn" id="project-link-12" data-project-id="11"
-                aria-label="See More about Revenue and Profit Analysis Dashboard">
-                See More
-                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"
-                  stroke-width="2">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
-                </svg>
-              </button>
+
+            <div class="project-column-footer">
+              <div class="carousel-dots" id="dataDots" aria-label="Navigasi Data Projects"></div>
+              <span class="carousel-counter" id="dataCounter">1 / 7</span>
             </div>
-          </article>
+          </div>
 
         </div>
       </div>
@@ -806,30 +876,92 @@
       }
 
       /* ==================
-         MAIN CAROUSEL (project cards)
+         MAIN CAROUSELS (Web & Data project cards)
          ================== */
-      var carousel = document.getElementById('carousel');
-      var prev = document.getElementById('prevBtn');
-      var next = document.getElementById('nextBtn');
+      function initProjectCarousel(config) {
+        var carouselEl = document.getElementById(config.carouselId);
+        var prevBtn = document.getElementById(config.prevId);
+        var nextBtn = document.getElementById(config.nextId);
+        var dotsEl = document.getElementById(config.dotsId);
+        var counterEl = document.getElementById(config.counterId);
 
-      function step() {
-        var card = carousel.firstElementChild;
-        return card ? card.getBoundingClientRect().width + 24 : 300;
+        if (!carouselEl || !prevBtn || !nextBtn || !dotsEl || !counterEl) return;
+
+        var cards = Array.prototype.slice.call(carouselEl.querySelectorAll('.project-card'));
+        if (!cards.length) return;
+
+        var activeIndex = 0;
+
+        function getStep() {
+          var gap = parseFloat(window.getComputedStyle(carouselEl).gap) || 20;
+          return (cards[0].getBoundingClientRect().width || carouselEl.clientWidth) + gap;
+        }
+
+        function scrollToIndex(idx) {
+          var targetIdx = Math.max(0, Math.min(idx, cards.length - 1));
+          carouselEl.scrollTo({
+            left: cards[targetIdx].offsetLeft - carouselEl.offsetLeft,
+            behavior: 'smooth'
+          });
+        }
+
+        dotsEl.innerHTML = '';
+        cards.forEach(function (_, i) {
+          var dot = document.createElement('button');
+          dot.className = 'carousel-dot';
+          dot.type = 'button';
+          dot.setAttribute('aria-label', 'Slide ' + (i + 1));
+          dot.addEventListener('click', function () {
+            scrollToIndex(i);
+          });
+          dotsEl.appendChild(dot);
+        });
+
+        var dots = Array.prototype.slice.call(dotsEl.querySelectorAll('.carousel-dot'));
+
+        function updateState() {
+          var stepSize = getStep();
+          var maxScroll = carouselEl.scrollWidth - carouselEl.clientWidth - 2;
+          var idx = Math.max(0, Math.min(cards.length - 1, Math.round(carouselEl.scrollLeft / stepSize)));
+          activeIndex = idx;
+
+          prevBtn.disabled = idx === 0;
+          nextBtn.disabled = idx === cards.length - 1 || carouselEl.scrollLeft >= maxScroll;
+
+          dots.forEach(function (dot, i) {
+            dot.classList.toggle('active', i === idx);
+          });
+
+          counterEl.textContent = (idx + 1) + ' / ' + cards.length;
+        }
+
+        prevBtn.addEventListener('click', function () { scrollToIndex(activeIndex - 1); });
+        nextBtn.addEventListener('click', function () { scrollToIndex(activeIndex + 1); });
+        carouselEl.addEventListener('scroll', updateState, { passive: true });
+        window.addEventListener('resize', updateState);
+        carouselEl.addEventListener('keydown', function (e) {
+          if (e.key === 'ArrowRight') { e.preventDefault(); nextBtn.click(); }
+          if (e.key === 'ArrowLeft') { e.preventDefault(); prevBtn.click(); }
+        });
+
+        updateState();
       }
-      function updateCarousel() {
-        var max = carousel.scrollWidth - carousel.clientWidth - 2;
-        prev.disabled = carousel.scrollLeft <= 2;
-        next.disabled = carousel.scrollLeft >= max;
-      }
-      prev.addEventListener('click', function () { carousel.scrollBy({ left: -step(), behavior: 'smooth' }); });
-      next.addEventListener('click', function () { carousel.scrollBy({ left: step(), behavior: 'smooth' }); });
-      carousel.addEventListener('scroll', updateCarousel, { passive: true });
-      window.addEventListener('resize', updateCarousel);
-      carousel.addEventListener('keydown', function (e) {
-        if (e.key === 'ArrowRight') { e.preventDefault(); next.click(); }
-        if (e.key === 'ArrowLeft') { e.preventDefault(); prev.click(); }
+
+      initProjectCarousel({
+        carouselId: 'webCarousel',
+        prevId: 'webPrevBtn',
+        nextId: 'webNextBtn',
+        dotsId: 'webDots',
+        counterId: 'webCounter'
       });
-      updateCarousel();
+
+      initProjectCarousel({
+        carouselId: 'dataCarousel',
+        prevId: 'dataPrevBtn',
+        nextId: 'dataNextBtn',
+        dotsId: 'dataDots',
+        counterId: 'dataCounter'
+      });
 
       /* ==================
          PROJECT MODAL & DOC CAROUSEL
